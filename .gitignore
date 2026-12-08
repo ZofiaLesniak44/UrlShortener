@@ -1,0 +1,5 @@
+﻿.env
+shortener.db
+venv/
+__pycache__/
+.idea/
